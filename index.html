@@ -34,7 +34,7 @@
   li{margin:4px 0}
   .manifesto p{font-size:17px;line-height:1.75;margin:0 0 14px;color:#C9D4E3}
   h2 .tag{font-size:16px;font-weight:500;color:var(--secondary);white-space:normal}
-  .manifesto .hl{color:var(--secondary);font-weight:700;font-style:italic}
+  .hl,.manifesto .hl{color:var(--secondary);font-weight:700;font-style:italic}
   .manifesto .sign{font-size:19px;font-weight:800;font-style:italic;color:var(--secondary);margin-top:6px}
   .note{border-left:3px solid var(--warn);background:rgba(255,167,38,.08);padding:10px 14px;border-radius:8px;margin:14px 0}
   table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:14px}
@@ -127,7 +127,7 @@
       <tr><th>Kullanıcı</th><th>Veriler</th></tr>
       <tr><td>Şoför</td><td>Ad soyad, telefon numarası, profil fotoğrafı, araç bilgileri (marka, model, yıl, plaka, koltuk ve bagaj kapasitesi, özellikler) ve araç fotoğrafları, TÜRSAB belge bilgisi, transfer sırasında konum, transfer adımları ve zamanları</td></tr>
       <tr><td>Koordinatör</td><td>Ad / firma adı, telefon numarası, profil fotoğrafı, TÜRSAB belge bilgisi, girdiği iş bilgileri (tarih, saat, güzergah, uçuş kodu, ücret, notlar)</td></tr>
-      <tr><td>Misafir</td><td>Koordinatörün girdiği ad ve telefon numarası, uygulama içi mesajlar, tercih edilen dil, bildirim anahtarı. Misafirler kayıt olmaz; uygulamaya yalnızca kendilerine verilen transfer koduyla girer.</td></tr>
+      <tr><td>Misafir</td><td>Koordinatörün isteğe bağlı olarak girdiği ad ve telefon numarası, uygulama içi mesajlar, tercih edilen dil, bildirim anahtarı. Misafirler kayıt olmaz; uygulamaya yalnızca kendilerine verilen transfer koduyla girer.</td></tr>
       <tr><td>Herkes</td><td>Bildirim (push) anahtarı, uygulama içi mesajlar, iptal ve anlaşmazlık kayıtları, teknik kayıtlar</td></tr>
     </table>
     <p><strong>Sağlık verisi, kimlik numarası, banka veya kart bilgisi toplamıyoruz.</strong> Şoförlerin D2, SRC, psikoteknik ve benzeri yasal belgeleri uygulamaya yüklenmez; şoför, bu belgelerin tam ve geçerli olduğunu kayıt sırasında beyan eder. Şoför ve koordinatörden yalnızca TÜRSAB belge bilgisi (belge numarası, acenta adı ve belge görseli) alınır.</p>
@@ -166,7 +166,7 @@
       <tr><td>Uçuş bilgisi sağlayıcısı</td><td>Uçuş durumu</td><td>Yalnızca uçuş kodu (kişisel veri içermez)</td></tr>
     </table>
     <p>Ayrıca transferin tarafları birbirinin gerekli bilgilerini görür: misafir, atanan şoförün adını, aracını ve plakasını; atanan şoför, misafirin adını ve telefonunu görür. Misafir ile şoför arasındaki uygulama içi yazışmaları, misafiri getiren iş veren de görebilir. <strong>Ücret bilgisi misafire gösterilmez.</strong></p>
-    <p>Kanunen zorunlu olduğu hallerde veriler yalnızca yetkili mercilerle paylaşılabilir.</p>
+    <p>Verileriniz, <span class="hl">yalnızca resmi ve yasal bir talep olduğunda</span> ve kanunun zorunlu kıldığı ölçüde yetkili mercilerle paylaşılabilir.</p>
 
     <h3>7. Yurt dışına aktarım</h3>
     <p>Yukarıdaki hizmet sağlayıcıların sunucuları Türkiye dışında (ağırlıklı olarak Avrupa Birliği'nde) bulunabilir. Bu aktarım, hizmetin sunulabilmesi için gereklidir ve KVKK'nın yurt dışına aktarıma ilişkin hükümlerine uygun olarak yapılır.</p>
@@ -175,12 +175,12 @@
     <ul>
       <li><strong>Canlı konum:</strong> transfer süresince; transfer bitince silinir.</li>
       <li><strong>Hesap bilgileri:</strong> hesap silinene kadar.</li>
-      <li><strong>Misafir adı, telefonu ve mesajları:</strong> transferin tamamlanmasından sonra en fazla 6 ay; sonra silinir veya anonimleştirilir.</li>
+      <li><strong>Misafir adı, telefonu</strong> (sisteme girildiyse; sistemin çalışması için misafir telefon numarası girilmesi gerekmez) <strong>ve mesajları:</strong> transferin tamamlanmasından en fazla 1 ay sonra silinir.</li>
       <li><strong>İş kayıtları</strong> (tarih, güzergah, durum, iptal ve anlaşmazlık kayıtları): şeffaflık ve olası uyuşmazlıklar için saklanır; hesap silindiğinde kişiyle bağlantısı kaldırılır ("Silinmiş kullanıcı").</li>
     </ul>
 
     <h3>9. Hesap silme</h3>
-    <p>Hesabınızı istediğiniz zaman uygulama içinden silebilirsiniz: <strong>Profil → Hesap Ayarları → Hesabı Sil</strong>. Silme işlemiyle giriş hesabınız, profiliniz, araç bilgileriniz ve bildirim anahtarınız silinir. Uygulamaya erişemiyorsanız <a href="mailto:destek@2ttransfertraffic.com">destek@2ttransfertraffic.com</a> adresine kayıtlı telefon numaranızla yazabilirsiniz.</p>
+    <p>Hesabınızı istediğiniz zaman uygulama içinden silebilirsiniz: <strong>Profil → Hesap Ayarları → Hesabı Sil</strong>. Silme işlemiyle giriş hesabınız, profiliniz, araç bilgileriniz ve bildirim anahtarınız silinir. <span class="hl">Dijital kimliğiniz de kalıcı olarak silinir: puanlarınız, yorumlarınız ve iş geçmişiniz profilinizden kaldırılır ve geri getirilemez.</span> Yeni bir hesap açarsanız sıfırdan başlarsınız. Karşı tarafın kayıtlarında ilgili işler yalnızca "Silinmiş kullanıcı" olarak görünür. Uygulamaya erişemiyorsanız <a href="mailto:destek@2ttransfertraffic.com">destek@2ttransfertraffic.com</a> adresine kayıtlı telefon numaranızla yazabilirsiniz.</p>
 
     <h3>10. KVKK kapsamındaki haklarınız</h3>
     <p>KVKK m.11 uyarınca; verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını öğrenme, aktarıldığı kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, otomatik sistemlerle analiz sonucu aleyhinize bir sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme haklarına sahipsiniz. Taleplerinizi <a href="mailto:destek@2ttransfertraffic.com">destek@2ttransfertraffic.com</a> adresine iletebilirsiniz; en geç 30 gün içinde yanıtlanır.</p>
@@ -301,7 +301,7 @@
       <tr><th>User</th><th>Data</th></tr>
       <tr><td>Driver</td><td>Name, phone number, profile photo, vehicle details (make, model, year, plate, seats, luggage capacity, features) and vehicle photos, TÜRSAB certificate details, location during a transfer, transfer steps and times</td></tr>
       <tr><td>Coordinator</td><td>Name / company name, phone number, profile photo, TÜRSAB certificate details, job details they enter (date, time, route, flight number, price, notes)</td></tr>
-      <tr><td>Guest</td><td>Name and phone number entered by the coordinator, in-app messages, preferred language, notification token. Guests do not register; they only enter the transfer code they were given.</td></tr>
+      <tr><td>Guest</td><td>Name and phone number optionally entered by the coordinator, in-app messages, preferred language, notification token. Guests do not register; they only enter the transfer code they were given.</td></tr>
       <tr><td>Everyone</td><td>Notification (push) token, in-app messages, cancellation and dispute records, technical logs</td></tr>
     </table>
     <p><strong>We do not collect health data, national ID numbers, or bank or card details.</strong> Drivers do not upload their D2, SRC, psychotechnical or similar documents; they declare at registration that all legally required documents are complete and valid. From drivers and coordinators we only collect TÜRSAB certificate details (certificate number, agency name and certificate image).</p>
@@ -340,7 +340,7 @@
       <tr><td>Flight information provider</td><td>Flight status</td><td>Flight number only (no personal data)</td></tr>
     </table>
     <p>The parties to a transfer also see the information they need: the guest sees the assigned driver's name, vehicle and plate; the assigned driver sees the guest's name and phone number. The job provider who brought the guest can also see the in-app conversation between the guest and the driver. <strong>Prices are never shown to guests.</strong></p>
-    <p>Data may be shared with competent authorities only where required by law.</p>
+    <p>Your data may be shared with competent authorities <span class="hl">only upon an official and lawful request</span>, and only to the extent required by law.</p>
 
     <h3>7. International transfers</h3>
     <p>The servers of the providers above may be located outside Türkiye (mainly in the European Union). These transfers are necessary to provide the service and are carried out in line with the KVKK provisions on cross-border transfers.</p>
@@ -349,12 +349,12 @@
     <ul>
       <li><strong>Live location:</strong> during the transfer; deleted when it ends.</li>
       <li><strong>Account data:</strong> until the account is deleted.</li>
-      <li><strong>Guest name, phone and messages:</strong> up to 6 months after the transfer is completed; then deleted or anonymised.</li>
+      <li><strong>Guest name, phone</strong> (if entered; the guest's phone number is not required for the system to work) <strong>and messages:</strong> deleted at most 1 month after the transfer is completed.</li>
       <li><strong>Job records</strong> (date, route, status, cancellation and dispute records): kept for transparency and possible disputes; when an account is deleted, the link to the person is removed ("Deleted user").</li>
     </ul>
 
     <h3>9. Account deletion</h3>
-    <p>You can delete your account at any time in the app: <strong>Profile → Account Settings → Delete Account</strong>. This deletes your login, profile, vehicle details and notification token. If you cannot access the app, email <a href="mailto:destek@2ttransfertraffic.com">destek@2ttransfertraffic.com</a> and include your registered phone number.</p>
+    <p>You can delete your account at any time in the app: <strong>Profile → Account Settings → Delete Account</strong>. This deletes your login, profile, vehicle details and notification token. <span class="hl">Your digital identity is deleted permanently too: your ratings, reviews and job history are removed from your profile and cannot be restored.</span> If you open a new account, you start from scratch. In the other party's records, the related jobs only appear as "Deleted user". If you cannot access the app, email <a href="mailto:destek@2ttransfertraffic.com">destek@2ttransfertraffic.com</a> and include your registered phone number.</p>
 
     <h3>10. Your rights</h3>
     <p>Under Article 11 of the KVKK you have the right to learn whether your data is processed, request information about it, learn the purpose of processing and the parties it is shared with, request correction, deletion or destruction, object to results produced solely by automated systems, and claim compensation for unlawful processing. Send requests to <a href="mailto:destek@2ttransfertraffic.com">destek@2ttransfertraffic.com</a>; we reply within 30 days at the latest.</p>
