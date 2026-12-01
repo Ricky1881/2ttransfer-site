@@ -32,6 +32,10 @@
   section h3{color:var(--white);font-size:17px;margin:22px 0 6px}
   ul{padding-left:20px;margin:6px 0 12px}
   li{margin:4px 0}
+  .manifesto p{font-size:17px;line-height:1.75;margin:0 0 14px;color:#C9D4E3}
+  h2 .tag{font-size:16px;font-weight:500;color:var(--secondary);white-space:normal}
+  .manifesto .hl{color:var(--secondary);font-weight:700;font-style:italic}
+  .manifesto .sign{font-size:19px;font-weight:800;font-style:italic;color:var(--secondary);margin-top:6px}
   .note{border-left:3px solid var(--warn);background:rgba(255,167,38,.08);padding:10px 14px;border-radius:8px;margin:14px 0}
   table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:14px}
   th,td{text-align:left;border-bottom:1px solid var(--border);padding:8px 6px;vertical-align:top}
@@ -76,7 +80,18 @@
 
   <section id="durus">
     <h2>2T'nin Duruşu</h2>
-    <p>Antalya'da transfer işleri bugün büyük ölçüde mesajlaşma grupları üzerinden, kayıtsız ve dağınık biçimde koordine ediliyor. 2T bu koordinasyonu <strong>düzenli, kayıtlı ve şeffaf</strong> hale getirmek için var.</p>
+    <div class="manifesto">
+      <p>Antalya her yıl milyonlarca misafir ağırlıyor ve onları kapıda en iyi araçlar bekliyor. Ama araca ulaşana kadarki süreç hâlâ dünün yöntemleriyle işliyor.</p>
+      <p>Elinde kâğıtla bekleyen şoförler, telefonla şoförünü arayan misafirler, rötarı son anda öğrenen sürücüler. İşler kayıtsız gruplarda el değiştiriyor, misafirin numarası elden ele dolaşıyor, emekle kazanılan müşteri bazen sessizce el değiştiriyor. Sorunlar da "o şunu dedi, bu bunu dedi" ile çözülmeye çalışılıyor.</p>
+      <p>Bu sektörün emeği büyük; eksik olan, o emeği görünür kılan bir sistem.</p>
+      <p><strong>2T bu düzeni kurmak için var:</strong> belgeli profesyoneller, kayıtlı işler, şeffaf adımlar.</p>
+      <p><strong>Misafir için tek bir kod yeter.</strong> Kayıt yok, telefon numarası yok. Misafir kendisine verilen 2T koduyla tüm transferlerini, şoförünü, aracını ve plakasını görür; şoförünü haritada canlı takip eder. Havalimanında tabela aramaz; 2T'nin canlı konum ve mesajlaşma altyapısıyla şoförünü kolayca bulur. <span class="hl">Telefon numarası kimseyle paylaşılmadığı için müşteri, onu getirenin müşterisi olarak kalır.</span></p>
+      <p><strong>Dil engeli yok.</strong> Şoför, uygulama içi mesajlaşmayla dünyanın her yerinden gelen misafirle havalimanında kendi dilinde konuşur. <span class="hl">Mesajlar otomatik olarak çevrilir. İş veren de bu yazışmaları görebilir; böylece hiçbir şey arada kaybolmaz.</span></p>
+      <p><strong>Herkesin bir dijital kimliği var.</strong> Şoförün belgesi, aracı, puanı ve misafir yorumları profilinde durur. İş verenin de öyle: kaç iş verdiği, sözünü ne kadar tuttuğu herkesin görebileceği yerdedir. Kim olduğunu anlatmaya gerek kalmaz; yaptığın iş seni anlatır.</p>
+      <p><strong>Güven, kayıtla başlar.</strong> 2T'de her işin bir geçmişi vardır: kim verdi, kim aldı, ne zaman yola çıkıldı, misafir ne zaman alındı. Bu kayıtlar kimseyi izlemek için değil, <strong>iki tarafın da hakkını korumak</strong> için tutulur. Şoför, son dakika iptal edilen bir işte boşa yol gittiğini; iş veren, misafirinin zamanında alındığını belgeleyebilir. "Ben gittim", "sen gelmedin" tartışmalarının yerini kayıtlar alır. <span class="hl">İş veren de şoförünü uygulama üzerinden adım adım, canlı olarak takip eder.</span></p>
+      <p>Misafirlerin yorumları ve puanları emeğin karşılığını görünür kılar. <span class="hl">İyi iş yapan şoför öne çıkar, sözünü tutan iş veren tercih edilir.</span> Son dakika iptalleri ve anlaşmazlıklar herkesin görebileceği şekilde sayılır; böylece itibar, sözle değil, yapılan işle kazanılır.</p>
+      <p class="sign">2T'de her transfer bir sözdür.</p>
+    </div>
     <h3>2T ne yapar?</h3>
     <ul>
       <li>İşi veren ile işi yapan arasındaki <strong>bilgi akışını</strong> düzenler: iş bilgisi, atama, durum, uçuş takibi, mesajlaşma.</li>
@@ -116,6 +131,7 @@
       <tr><td>Herkes</td><td>Bildirim (push) anahtarı, uygulama içi mesajlar, iptal ve anlaşmazlık kayıtları, teknik kayıtlar</td></tr>
     </table>
     <p><strong>Sağlık verisi, kimlik numarası, banka veya kart bilgisi toplamıyoruz.</strong> Şoförlerin D2, SRC, psikoteknik ve benzeri yasal belgeleri uygulamaya yüklenmez; şoför, bu belgelerin tam ve geçerli olduğunu kayıt sırasında beyan eder. Şoför ve koordinatörden yalnızca TÜRSAB belge bilgisi (belge numarası, acenta adı ve belge görseli) alınır.</p>
+    <p>Belgelerin geçerliliği ve saklanması kullanıcının kendi sorumluluğundadır.</p>
 
     <h3>3. Konum verisi</h3>
     <ul>
@@ -149,7 +165,8 @@
       <tr><td>Bildirim hizmeti sağlayıcısı</td><td>Bildirim gönderimi</td><td>Bildirim anahtarı ve bildirim metni</td></tr>
       <tr><td>Uçuş bilgisi sağlayıcısı</td><td>Uçuş durumu</td><td>Yalnızca uçuş kodu (kişisel veri içermez)</td></tr>
     </table>
-    <p>Ayrıca transferin tarafları birbirinin gerekli bilgilerini görür: misafir, atanan şoförün adını, aracını ve plakasını; atanan şoför, misafirin adını ve telefonunu görür. <strong>Ücret bilgisi misafire gösterilmez.</strong></p>
+    <p>Ayrıca transferin tarafları birbirinin gerekli bilgilerini görür: misafir, atanan şoförün adını, aracını ve plakasını; atanan şoför, misafirin adını ve telefonunu görür. Misafir ile şoför arasındaki uygulama içi yazışmaları, misafiri getiren iş veren de görebilir. <strong>Ücret bilgisi misafire gösterilmez.</strong></p>
+    <p>Kanunen zorunlu olduğu hallerde veriler yalnızca yetkili mercilerle paylaşılabilir.</p>
 
     <h3>7. Yurt dışına aktarım</h3>
     <p>Yukarıdaki hizmet sağlayıcıların sunucuları Türkiye dışında (ağırlıklı olarak Avrupa Birliği'nde) bulunabilir. Bu aktarım, hizmetin sunulabilmesi için gereklidir ve KVKK'nın yurt dışına aktarıma ilişkin hükümlerine uygun olarak yapılır.</p>
@@ -237,7 +254,18 @@
 
   <section id="position">
     <h2>Our Position</h2>
-    <p>Today, transfer work in Antalya is largely coordinated through messaging groups, without records and in a scattered way. 2T exists to make that coordination <strong>organised, recorded and transparent</strong>.</p>
+    <div class="manifesto">
+      <p>Antalya welcomes millions of guests every year, and the finest vehicles are waiting for them at the door. But the journey to that vehicle still runs on yesterday's methods.</p>
+      <p>Drivers holding paper signs, guests phoning around for their driver, drivers learning about delays at the last minute. Jobs change hands in unrecorded groups, guests' numbers are passed around, and a hard-won customer is sometimes quietly taken away. Problems are settled with "he said, she said".</p>
+      <p>This industry works hard; what it lacks is a system that makes that work visible.</p>
+      <p><strong>2T exists to build that order:</strong> certified professionals, recorded jobs, transparent steps.</p>
+      <p><strong>One code is all a guest needs.</strong> No registration, no phone number. With the 2T code they were given, guests see all their transfers, their driver, vehicle and plate, and follow the driver live on the map. No hunting for name signs at the airport: with 2T's live location and messaging, guests find their driver easily. <span class="hl">Because their phone number is never shared, the customer stays the customer of whoever brought them.</span></p>
+      <p><strong>No language barrier.</strong> Through in-app messaging, drivers talk to guests from anywhere in the world at the airport, each in their own language. <span class="hl">Messages are translated automatically. The job provider can see these conversations too, so nothing gets lost in between.</span></p>
+      <p><strong>Everyone has a digital identity.</strong> A driver's certificate, vehicle, rating and guest reviews live on their profile. The same goes for job providers: how many jobs they have given and how well they keep their word is visible to all. No need to explain who you are; your work speaks for you.</p>
+      <p><strong>Trust starts with a record.</strong> Every job on 2T has a history: who gave it, who took it, when the driver set off, when the guest was picked up. These records are not kept to watch anyone; they exist <strong>to protect the rights of both sides</strong>. A driver can show that they made a wasted trip for a job cancelled at the last minute; a job provider can show that their guest was picked up on time. Records replace the "I was there" and "you never came" arguments. <span class="hl">The job provider can also follow their driver step by step, live, in the app.</span></p>
+      <p>Guest reviews and ratings make good work visible. <span class="hl">Drivers who do great work stand out, and job providers who keep their word are preferred.</span> Last-minute cancellations and disputes are counted where everyone can see them, so reputation is earned by the work done, not by words.</p>
+      <p class="sign">On 2T, every transfer is a promise.</p>
+    </div>
     <h3>What 2T does</h3>
     <ul>
       <li>Organises the <strong>flow of information</strong> between the party giving the job and the party doing it: job details, assignment, status, flight tracking, messaging.</li>
@@ -277,6 +305,7 @@
       <tr><td>Everyone</td><td>Notification (push) token, in-app messages, cancellation and dispute records, technical logs</td></tr>
     </table>
     <p><strong>We do not collect health data, national ID numbers, or bank or card details.</strong> Drivers do not upload their D2, SRC, psychotechnical or similar documents; they declare at registration that all legally required documents are complete and valid. From drivers and coordinators we only collect TÜRSAB certificate details (certificate number, agency name and certificate image).</p>
+    <p>Users are responsible for the validity and safekeeping of these documents.</p>
 
     <h3>3. Location data</h3>
     <ul>
@@ -310,7 +339,8 @@
       <tr><td>Notification service provider</td><td>Push notifications</td><td>Notification token and text</td></tr>
       <tr><td>Flight information provider</td><td>Flight status</td><td>Flight number only (no personal data)</td></tr>
     </table>
-    <p>The parties to a transfer also see the information they need: the guest sees the assigned driver's name, vehicle and plate; the assigned driver sees the guest's name and phone number. <strong>Prices are never shown to guests.</strong></p>
+    <p>The parties to a transfer also see the information they need: the guest sees the assigned driver's name, vehicle and plate; the assigned driver sees the guest's name and phone number. The job provider who brought the guest can also see the in-app conversation between the guest and the driver. <strong>Prices are never shown to guests.</strong></p>
+    <p>Data may be shared with competent authorities only where required by law.</p>
 
     <h3>7. International transfers</h3>
     <p>The servers of the providers above may be located outside Türkiye (mainly in the European Union). These transfers are necessary to provide the service and are carried out in line with the KVKK provisions on cross-border transfers.</p>
