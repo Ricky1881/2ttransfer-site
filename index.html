@@ -507,8 +507,14 @@
   (function(){
     var l = null;
     try { l = localStorage.getItem('2t-lang'); } catch (e) {}
-    if (!l) l = (location.hash === '#why' || location.hash === '#position' || location.hash === '#privacy' || location.hash === '#terms' || location.hash === '#support' || (navigator.language || '').slice(0,2) !== 'tr') ? 'en' : 'tr';
+    var h = location.hash;
+    var EN = ['#why','#position','#privacy','#terms','#support','#delete-account'];
+    var TR = ['#neden','#durus','#gizlilik','#kosullar','#destek','#hesap-silme'];
+    if (EN.indexOf(h) > -1) l = 'en';
+    else if (TR.indexOf(h) > -1) l = 'tr';
+    else if (!l) l = (navigator.language || '').slice(0,2) !== 'tr' ? 'en' : 'tr';
     setLang(l);
+    if (h) { var t = document.querySelector(h); if (t) setTimeout(function(){ t.scrollIntoView(); }, 50); }
   })();
 </script>
 </body>
